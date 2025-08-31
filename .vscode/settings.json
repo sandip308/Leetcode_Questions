@@ -1,0 +1,10 @@
+{
+  "files.associations": {
+    "392_is_subsequence": "c",
+    "ostream": "cpp",
+    "sstream": "cpp",
+    "regex": "cpp",
+    "*.tcc": "cpp",
+    "valarray": "cpp"
+  }
+}
